@@ -1,0 +1,20 @@
+{
+  "name": "insightguardai",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsc --noEmit --strict --jsx react --esModuleInterop --lib es2020,dom ui.tsx && esbuild ui.tsx --bundle --minify --outfile=public/app.js",
+    "test": "python -m pytest -q"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  }
+}

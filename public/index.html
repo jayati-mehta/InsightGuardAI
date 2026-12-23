@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>InsightGuard AI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f3f5fa;
+      color: #182843;
+      font: 16px/1.5 system-ui;
+    }
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 32px 5%;
+    }
+    header,
+    section {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    header {
+      color: #235cc4;
+      font-weight: 700;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      letter-spacing: -0.05em;
+      margin: 34px 0 0;
+    }
+    p {
+      margin: 6px 0 20px;
+    }
+    label,
+    article {
+      flex: 1;
+      min-width: 0;
+      font-weight: 600;
+    }
+    textarea,
+    article {
+      padding: 16px;
+      background: white;
+      border: 1px solid #ced6e4;
+      border-radius: 12px;
+      overflow-wrap: anywhere;
+    }
+    textarea {
+      width: 100%;
+      font: inherit;
+      font-weight: 400;
+      color: inherit;
+      display: block;
+      margin: 6px 0 16px;
+      resize: vertical;
+    }
+    button,
+    select {
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font: inherit;
+      background: #2056c7;
+      color: white;
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.5;
+    }
+    select,
+    header button {
+      color: #1748a4;
+      background: #e4edff;
+    }
+    small {
+      display: block;
+      color: #596882;
+      font-weight: 400;
+      margin: 8px 0 14px;
+    }
+    b {
+      color: #90410b;
+      font-size: 14px;
+    }
+    article {
+      margin-bottom: 12px;
+    }
+    @media (max-width: 650px) {
+      section {
+        display: block;
+      }
+    }
+  </style>
+  <main id="root"></main>
+  <script src="/app.js"></script>
+</html>

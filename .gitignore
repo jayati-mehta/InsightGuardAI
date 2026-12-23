@@ -1,0 +1,6 @@
+*.db*
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+public/app.js*
